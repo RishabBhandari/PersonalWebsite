@@ -9,6 +9,11 @@
 
 
     <style>
+        /* Smooth scrolling (must be set on html to affect the page) */
+        html {
+            scroll-behavior: smooth;
+        }
+
         /* General body styles */
         body {
             font-family: "Arial", sans-serif;
@@ -18,8 +23,6 @@
             padding: 0;
             transition: background-color 0.5s;
             animation: pronounced-shades 10s infinite;
-            scroll-behavior: smooth;
-            /* Smooth scrolling behavior */
         }
 
         /* Keyframe animation for background shades */
@@ -338,6 +341,12 @@
             </tr>
             <!-- Blog Entries -->
 
+            <tr>
+                <td><a
+                        href="https://docs.google.com/document/d/1AomvC4kFWfF1s3hTvecNigI9o1VyGe60DFv9zIs6K4M/edit?usp=sharing">
+                        2027 Predictions </a></td>
+                <td style="padding-left: 30px;">December 2026</td>
+            </tr>
 
             <tr>
                 <td><a
@@ -445,7 +454,7 @@
             <tr>
                 <td>
 
-                    <Br></Br>
+                    <br><br>
                     <a
                         href="https://docs.google.com/document/d/1DgebsayTkxCUjZQqXYKkGm5pI2AEzyajlAzq2yxBonU/edit?usp=sharing">
                         Favorite Quotes</a>
@@ -466,16 +475,16 @@
         <div class="experience">
             <h3>Alkeon Capital</h3>
             <p class="details">2023 - Present • San Francisco, California</p>
-            <p class="investments">Investments: 6Sense; Anthropic; Ashby; Canva; Databricks; Deepgram; Drata; ElevenLabs; Fal AI; Legora; Odoo; OpenEvidence; Physical Intelligence; Verkada; Zip
+            <p class="investments">Private Investments: Ashby; Canva; Crusoe; Cognition; Databricks; Deepgram; Drata; ElevenLabs; fal AI; Helsing; Legora; Lumilens; Odoo; OpenEvidence; Physical Intelligence; Verkada; Zip
             </p>
-            <p>Exits: Figma (FIG US); Armis(Acquired by NOW); AuditBoard (Acquired by Hg)</p>
+            <p>Exits: Anthropic (ANT US); Figma (FIG US); Armis (Acq. by NOW); AuditBoard (Acq. by Hg)</p>
         </div>
 
         <div class="experience" style="margin-top: 30px;">
             <h3>ICONIQ Capital</h3>
             <p class="details">2021 - 2023 • San Francisco, California</p>
-            <p class="investments">Investments: Drata, Fivetran, Unite Us</p>
-            <p>Exits: Bill.com (BILL US), CrowdStrike (CRWD US)</p>
+            <p class="investments">Investments: Drata; Fivetran; Unite Us</p>
+            <p>Exits: Bill.com (BILL US); CrowdStrike (CRWD US)</p>
         </div>
 
         <h2 style="margin-top: 50px;">Education</h2>
@@ -520,7 +529,7 @@
             <li><a href="https://www.linkedin.com/in/rb725/">LinkedIn</a></li>
             <li><a href="https://strava.app.link/DklELy9eFOb">Strava</a></li>
             <li><a href="https://github.com/RishabBhandari">GitHub</a></li>
-            <li><a href="mailto: rishab.bhandari@gmail.com"> Email</a></li>
+            <li><a href="mailto:rishab.bhandari@gmail.com">Email</a></li>
 
         </ul>
     </section>
@@ -540,6 +549,7 @@
                 "I used to run a meme page in high school with over 10K followers",
                 "Selling custom t-shirts was my first entrepreneurial scheme",
                 "My favorite word is 'autotelic' — having a purpose in and not apart from itself",
+                "I recently ran my first marathon",
             ];
             const factElement = document.getElementById("dynamic-fact"); // Target dynamic part only
             let index = 0;
